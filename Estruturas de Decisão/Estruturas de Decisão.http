@@ -1,0 +1,6 @@
+@Estruturas_de_Decisão_HostAddress = http://localhost:5131
+
+GET {{Estruturas_de_Decisão_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
